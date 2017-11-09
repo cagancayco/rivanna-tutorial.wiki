@@ -32,3 +32,6 @@ The number of SUs sometimes takes time to update. To see when this number was la
 To check the availability of resources on Rivanna, use the `queues` command.
 
 ## Submitting Jobs
+
+Use `sbatch` to submit jobs to Rivanna.
+```sbatch jobscript.slurm```
