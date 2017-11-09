@@ -1,5 +1,3 @@
-# SLURM Commands Cheat Sheet
-
 ## Logging in
 There are several front-ends you can log onto. Any one of these will connect you to Rivanna.
 
@@ -7,12 +5,12 @@ There are several front-ends you can log onto. Any one of these will connect you
 `ssh mst3k@rivanna.hpc.virginia.edu`
 
 * Or use one of these:
-`ssh mst3k@interactive.hpc.virginia.edu`
-`ssh mst3k@rivanna1.hpc.virginia.edu`
-`ssh mst3k@rivanna2.hpc.virginia.edu`
-`ssh mst3k@rivanna3.hpc.virginia.edu`
-`ssh mst3k@rivanna5.hpc.virginia.edu`
-`ssh mst3k@rivanna6.hpc.virginia.edu`
+```ssh mst3k@interactive.hpc.virginia.edu
+ssh mst3k@rivanna1.hpc.virginia.edu
+ssh mst3k@rivanna2.hpc.virginia.edu
+ssh mst3k@rivanna3.hpc.virginia.edu
+ssh mst3k@rivanna5.hpc.virginia.edu
+ssh mst3k@rivanna6.hpc.virginia.edu```
 
 **rivanna4 is a development node for the system admins. Please do not use this.**
 
