@@ -12,7 +12,7 @@ ssh mst3k@rivanna3.hpc.virginia.edu
 ssh mst3k@rivanna5.hpc.virginia.edu
 ssh mst3k@rivanna6.hpc.virginia.edu
 ```
-
+rivanna5 and 6 are GPU front-ends.
 **rivanna4 is a development node for the system admins. Please do not use this.**
 
 The first time you log on you will be asked: 
