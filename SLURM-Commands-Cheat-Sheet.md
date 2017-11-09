@@ -34,4 +34,7 @@ To check the availability of resources on Rivanna, use the `queues` command.
 ## Submitting Jobs
 
 Use `sbatch` to submit jobs to Rivanna.
+
 ```sbatch jobscript.slurm```
+
+Use `squeue -u mst3k` or `jobq` to check on the status of your job.
