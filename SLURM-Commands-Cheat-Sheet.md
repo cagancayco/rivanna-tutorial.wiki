@@ -27,4 +27,8 @@ Type `yes` and hit 'Enter'.
 See how many service units (SUs) are available to you using the `allocations` command.
 
 The number of SUs sometimes takes time to update. To see when this number was last updated, use
-`allocations -a groupname`
+`allocations -a groupname`.
+
+To check the availability of resources on Rivanna, use the `queues` command.
+
+## Submitting Jobs
