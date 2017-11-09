@@ -22,4 +22,9 @@ Type `yes` and hit 'Enter'.
 
 **Off-Grounds Connection: You will need to use Cisco Anyconnect UVA Anywhere VPN.**
  
+## Allocations and Queues
 
+See how many service units (SUs) are available to you using the `allocations` command.
+
+The number of SUs sometimes takes time to update. To see when this number was last updated, use
+`allocations -a groupname`
