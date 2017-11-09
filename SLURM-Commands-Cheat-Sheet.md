@@ -70,4 +70,4 @@ Use `scancel JOBID` to cancel your job.
 Use `sfsq` to see how much space you have left on /scratch.
 
 ### Check Free Space on Value Storage.
-Use `du -h /nv/volXXX/your-value-storage` to see how much space you have left on your value storage.
+Use `df -h /nv/volXXX/your-value-storage` to see how much space you have left on your value storage.
