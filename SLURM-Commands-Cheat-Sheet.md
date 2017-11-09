@@ -40,6 +40,7 @@ Use `sbatch jobscript.slurm` to submit jobs to Rivanna.
 Use `squeue -u mst3k` or `jobq` to check on the status of your job.
 
 * Check Scheduled Start Time of Pending Job
+
 Use `scontrol show job JOBID` to see when your job is scheduled to run.
 
 * Cancel Job
