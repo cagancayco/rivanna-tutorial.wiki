@@ -10,7 +10,8 @@ ssh mst3k@rivanna1.hpc.virginia.edu
 ssh mst3k@rivanna2.hpc.virginia.edu
 ssh mst3k@rivanna3.hpc.virginia.edu
 ssh mst3k@rivanna5.hpc.virginia.edu
-ssh mst3k@rivanna6.hpc.virginia.edu```
+ssh mst3k@rivanna6.hpc.virginia.edu
+```
 
 **rivanna4 is a development node for the system admins. Please do not use this.**
 
