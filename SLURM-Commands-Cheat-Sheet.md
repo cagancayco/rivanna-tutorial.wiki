@@ -33,8 +33,14 @@ To check the availability of resources on Rivanna, use the `queues` command.
 
 ## Submitting Jobs
 
-Use `sbatch` to submit jobs to Rivanna.
+* Submit Job
+Use `sbatch jobscript.slurm` to submit jobs to Rivanna.
 
-```sbatch jobscript.slurm```
-
+* Check Job Status
 Use `squeue -u mst3k` or `jobq` to check on the status of your job.
+
+* Check Scheduled Start Time of Pending Job
+Use `scontrol show job JOBID` to see when your job is scheduled to run.
+
+* Cancel Job
+Use `scancel JOBID` to cancel your job.
