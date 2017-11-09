@@ -44,3 +44,11 @@ Use `scontrol show job JOBID` to see when your job is scheduled to run.
 
 ### Cancel Job
 Use `scancel JOBID` to cancel your job.
+
+## Storage
+
+### Check Free Space on /scratch
+Use `sfsq` to see how much space you have left on /scratch.
+
+### Check Free Space on Value Storage.
+Use `du -h /nv/volXXX/your-value-storage` to see how much space you have left on your value storage.
