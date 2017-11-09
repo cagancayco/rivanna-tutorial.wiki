@@ -31,6 +31,25 @@ The number of SUs sometimes takes time to update. To see when this number was la
 
 To check the availability of resources on Rivanna, use the `queues` command.
 
+## Modules
+
+### Load Module
+Use `module load software-package` to load a module.
+
+### See Available Modules
+Use `module avail` to see a list of all available modules.
+
+Use `module spider` to see a list of all available modules with descriptions.
+
+Use `module spider software-package` to see a description of a single module.
+
+Use `module list` to see all modules you have loaded.
+
+### Remove a Module from Your Environment
+Use `module remove software-package` to remove a module from your environment.
+
+Use `module purge` to remove all modules from your environment.
+
 ## Submitting Jobs
 
 ### Submit Job
